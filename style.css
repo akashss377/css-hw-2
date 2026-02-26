@@ -1,0 +1,32 @@
+h3{
+    text-align: right;
+    color: rgb(76, 142, 212);
+    font-family: sans-serif;
+    font-size: xx-large;
+}
+p{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    padding-bottom: 34px;
+    
+}
+table, th, td {
+border: 2px solid black;
+
+}
+table{
+    border-collapse: collapse;
+    width: 50%;
+    margin: auto;
+    
+}
+th{
+text-align: center;
+vertical-align: middle;
+}
+td{
+    
+ vertical-align: middle;
+    padding: 20px;
+}
